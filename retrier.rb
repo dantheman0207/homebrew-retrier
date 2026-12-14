@@ -5,12 +5,12 @@
 class Retrier < Formula
   desc "A tool for retrying commands until they succeed"
   homepage "https://github.com/dantheman0207/retrier"
-  version "0.1.20"
+  version "0.1.21"
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/dantheman0207/homebrew-retrier/releases/download/v0.1.20/retrier_0.1.20_darwin_arm64.tar.gz"
-    sha256 "74cd3b4626f31224e77fb319193e5d8231b3653ded863e76bd33fd805011968a"
+    url "https://github.com/dantheman0207/homebrew-retrier/releases/download/v0.1.21/retrier_0.1.21_darwin_arm64.tar.gz"
+    sha256 "05bd1c8d792e95940a0848e4fcadf6a36c5859107e1779568687aae821a072f1"
 
     define_method(:install) do
       bin.install "retrier"
